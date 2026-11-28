@@ -9,6 +9,7 @@ const BRANDS = {
   'BETWINNER': { bg: '#111827', fg: '#ffd400', short: 'B' },
   'PARIPESA':  { bg: '#e11d48', fg: '#ffffff', short: 'P' },
   'WINWIN':    { bg: '#0ea5e9', fg: '#ffffff', short: 'W' },
+  '1WIN':      { bg: '#2563eb', fg: '#ffffff', short: '1W' },
 };
 
 function CopyIcon() {
