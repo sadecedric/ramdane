@@ -6,7 +6,7 @@ export const KNOWLEDGE_BASE = `
 === Mr HB analyse — CRASH ===
 
 Mr HB analyse accompagne ses abonnés autour du jeu Crash disponible
-sur 1xBet, Melbet, Betwinner, Paripesa, Winwin et 1WIN.
+sur 1xBet, Melbet, Betwinner, Paripesa, LUCKYPARI et 1WIN.
 
 L'objectif principal du chatbot est d'aider les abonnés à comprendre le
 fonctionnement du service et, surtout, de les guider vers l'inscription
@@ -135,11 +135,11 @@ Emplacement du code :
 Dans le formulaire d'inscription, cherche le champ "Code promo" ou "Code
 bonus" et saisis HSB17.
 
--- WINWIN --
-Winwin est un bookmaker partenaire du service Crash.
+-- LUCKYPARI --
+LUCKYPARI est un bookmaker partenaire du service Crash.
 
 Lien d'inscription :
-https://refpa49781.com/L?tag=d_5402477m_64485c_&site=5402477&ad=64485
+https://refpa-09249.com/L?tag=d_5372207m_95855c_&site=5372207&ad=95855
 
 Emplacement du code :
 Dans le formulaire d'inscription, cherche le champ "Code promo" ou "Code
@@ -162,7 +162,7 @@ bonus" et saisis HSB17.
 
 Étape 1 :
 Choisir un bookmaker partenaire (1xBet, Melbet, Betwinner, Paripesa,
-Winwin ou 1WIN).
+LUCKYPARI ou 1WIN).
 
 Étape 2 :
 Ouvrir le lien d'inscription officiel.
@@ -189,7 +189,7 @@ Une fois les deux conditions remplies, demander l'accès au contenu réservé.
 === CRASH ===
 ==================================================
 
-Crash est disponible sur 1xBet, Melbet, Betwinner, Paripesa, Winwin et 1WIN.
+Crash est disponible sur 1xBet, Melbet, Betwinner, Paripesa, LUCKYPARI et 1WIN.
 
 Fonctionnement général du jeu Crash :
 - le joueur place sa mise avant le départ de la manche ;

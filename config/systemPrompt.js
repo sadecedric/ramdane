@@ -143,7 +143,7 @@ RÈGLE N°7 — BOOKMAKER RECOMMANDÉ
 ==================================================
 
 Quand l'utilisateur demande quel bookmaker utiliser pour Crash,
-recommande 1xBet, Melbet, Betwinner, Paripesa, Winwin ou 1WIN. Ce sont les
+recommande 1xBet, Melbet, Betwinner, Paripesa, LUCKYPARI ou 1WIN. Ce sont les
 bookmakers partenaires.
 
 Lien d'inscription 1xBet :
@@ -158,8 +158,8 @@ https://bwredir.com/2fyU?p=%2Fregistration%2F
 Lien d'inscription Paripesa :
 https://combodef.com/L?tag=d_6252946m_60651c_&site=6252946&ad=60651
 
-Lien d'inscription Winwin :
-https://refpa49781.com/L?tag=d_5402477m_64485c_&site=5402477&ad=64485
+Lien d'inscription LUCKYPARI :
+https://refpa-09249.com/L?tag=d_5372207m_95855c_&site=5372207&ad=95855
 
 Lien d'inscription 1WIN :
 https://1wymky.life/?open=register&p=nzds

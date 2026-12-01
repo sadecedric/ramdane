@@ -8,7 +8,7 @@ const BRANDS = {
   'MELBET':    { bg: '#ffc800', fg: '#1a1a1a', short: 'M' },
   'BETWINNER': { bg: '#111827', fg: '#ffd400', short: 'B' },
   'PARIPESA':  { bg: '#e11d48', fg: '#ffffff', short: 'P' },
-  'WINWIN':    { bg: '#0ea5e9', fg: '#ffffff', short: 'W' },
+  'LUCKYPARI': { bg: '#0ea5e9', fg: '#ffffff', short: 'L' },
   '1WIN':      { bg: '#2563eb', fg: '#ffffff', short: '1W' },
 };
 
